@@ -135,7 +135,12 @@ Issue one of the following commands to install TensorFlow in the active virtuale
 
 
 
-
+#Validate The Installation
+`# Python
+import tensorflow as tf
+hello = tf.constant('Hello, TensorFlow!')
+sess = tf.Session()
+print(sess.run(hello))`
 
 
 
