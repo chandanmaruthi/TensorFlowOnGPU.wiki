@@ -8,16 +8,13 @@ Architecturally, the CPU is composed of just few cores with lots of cache memory
 ![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/CPUvsGPU.jpg)
 
 
-##So why dont we all have more of them
+## So why dont we all have more of them
 Dedicated GPUs re large , need lots of cooling and power and are just too expensive.
 ![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/TeslaGPUAmazon.png)
 
-##Some people have such setups ,like this guy/gal
+## Some people have such setups ,like this guy/gal
 https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/GamingRig.jpg
 
 or 
-##These Guys at Datalog.ai
+## These Guys at Datalog.ai
 ![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/Screen%20Shot%202017-07-20%20at%203.16.11%20PM.png)
-
-
-![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/Screen%20Shot%202017-07-20%20at%201.40.50%20PM.png)Welcome to the TensorFlowOnGPU wiki!
