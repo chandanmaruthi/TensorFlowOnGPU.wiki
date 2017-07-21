@@ -13,8 +13,36 @@ Dedicated GPUs re large , need lots of cooling and power and are just too expens
 ![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/TeslaGPUAmazon.png)
 
 ## Some people have such setups ,like this guy/gal
-https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/GamingRig.jpg
+![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/GamingRig.jpg)
 
 or 
 ## These Guys at Datalog.ai
 ![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/Screen%20Shot%202017-07-20%20at%203.16.11%20PM.png)
+
+![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/AWSLaunchScreen.png)
+![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/AWSOptions.png)
+![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/AWS_EC2_Instances.png)
+![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/AWS_AMIs.png)
+![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/AWS_EC2_P2_Instance.png)
+![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/P2_Instance_details.png)
+![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/EC2_P2_Instance_storage.png)
+![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/AWS_EC2_P2_Instance_network_inbound.png)
+![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/AWS_EC2_P2_Instance_tags.png)
+![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/AWS_EC2_P2_Instance_security_key.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
