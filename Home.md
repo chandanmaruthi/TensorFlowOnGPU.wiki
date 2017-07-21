@@ -68,7 +68,7 @@ sudo apt-get install -y build-essential git python-pip libfreetype6-dev libxft-d
 sudo pip install -U pip`
 
 
-Installing CUDA 8
+## Installing CUDA 8
 Second we wish to use the latest version of the CUDA library with the instance type. The latest version at the date of writing this post is 8.0. To install CUDA download the package from NVIDIA and install it.
 'wget https://developer.nvidia.com/compute/cuda/8.0/prod/local_installers/cuda-repo-ubuntu1604-8-0-local_8.0.44-1_amd64-deb
 sudo dpkg -i cuda-repo-ubuntu1604-8-0-local_8.0.44-1_amd64-deb
@@ -76,7 +76,17 @@ rm cuda-repo-ubuntu1604-8-0-local_8.0.44-1_amd64-deb
 sudo apt-get update
 sudo apt-get install -y cuda'
 
-Installing cuDNN
+## Installing cuDNN
+
+![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/Nvidia_Developer_Portal.png)
+![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/Nvidia_Developer_Portal_Login.png)
+![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/Nvidia_Developer_PortalLogin_Landing.png)
+![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/Nvidia_Developer_PortalLogin_Landing.png)
+![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/Nvidia_Download_Cudnn.png)
+![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/Find_Right_CUDnn.png)
+
+Find_Right_CUDnn
+
 Third we want to download and install latest version of cuDNN. Downloading cuDNN requires logging into NVIDIA developer site, so we can’t use wget to fetch the files. Download the following files from NVIDIA and upload them to your AWS instance.
 
 cuDNN v5.1 Runtime Library for Ubuntu14.04 (Deb)
