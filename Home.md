@@ -96,13 +96,29 @@ export PATH=$PATH:$CUDA_ROOT/bin
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$CUDA_ROOT/lib64`
 
 
+## Installing TensorFlow
+https://www.tensorflow.org/install/install_linux
+
+Install pip and virtualenv by issuing one of the following commands:
+`$ sudo apt-get install python-pip python-dev python-virtualenv # for Python 2.7
+$ sudo apt-get install python3-pip python3-dev python-virtualenv # for Python 3.n`
 
 
 
-
-![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/AWS_EC2_P2_Instance_security_key.png)
-
-
+Create a virtualenv environment by issuing one of the following commands:
+$ virtualenv --system-site-packages targetDirectory # for Python 2.7
+$ virtualenv --system-site-packages -p python3 targetDirectory # for Python 3.n
+where targetDirectory specifies the top of the virtualenv tree. Our instructions assume that targetDirectory is ~/tensorflow, but you may choose any directory.
+Activate the virtualenv environment by issuing one of the following commands:
+` $ source ~/tensorflow/bin/activate # bash, sh, ksh, or zsh
+ $ source ~/tensorflow/bin/activate.csh  # csh or tcsh`
+The preceding source command should change your prompt to the following:
+ (tensorflow)$ 
+Issue one of the following commands to install TensorFlow in the active virtualenv environment:
+` (tensorflow)$ pip install --upgrade tensorflow      # for Python 2.7
+ (tensorflow)$ pip3 install --upgrade tensorflow     # for Python 3.n
+ (tensorflow)$ pip install --upgrade tensorflow-gpu  # for Python 2.7 and GPU
+ (tensorflow)$ pip3 install --upgrade tensorflow-gpu # for Python 3.n and GPU`
 
 
 
