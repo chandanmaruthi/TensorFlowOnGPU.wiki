@@ -19,15 +19,34 @@ or
 ## These Guys at Datalog.ai
 ![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/Screen%20Shot%202017-07-20%20at%203.16.11%20PM.png)
 
+## What is a GPU
 ![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/AWSLaunchScreen.png)
+
+## What is a GPU
 ![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/AWSOptions.png)
+
+## What is a GPU
 ![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/AWS_EC2_Instances.png)
+
+## What is a GPU
 ![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/AWS_AMIs.png)
+
+## What is a GPU
 ![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/AWS_EC2_P2_Instance.png)
+
+## What is a GPU
 ![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/P2_Instance_details.png)
+
+## What is a GPU
 ![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/EC2_P2_Instance_storage.png)
+
+## What is a GPU
 ![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/AWS_EC2_P2_Instance_network_inbound.png)
+
+## What is a GPU
 ![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/AWS_EC2_P2_Instance_tags.png)
+
+## What is a GPU
 ![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/AWS_EC2_P2_Instance_security_key.png)
 
 
