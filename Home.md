@@ -59,7 +59,10 @@ with the ease of EC2. You have the ability to launch several instances of few ba
 
 ## First Login
 ![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/AWS_EC2_P2_Instance_first_login.png)
-## What is a GPU
+## Check Hardware
+    $ lspci -nnk
+
+
 ![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/EC2_P2_Check_Hardware.png)
 ## What is a GPU
 ![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/AWS_EC2_P2_Instance_security_key.png)
