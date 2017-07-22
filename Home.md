@@ -72,20 +72,21 @@ with the ease of EC2. You have the ability to launch several instances of few ba
 http://expressionflow.com/2016/10/09/installing-tensorflow-on-an-aws-ec2-p2-gpu-instance/
 
 
-## Installing Prerequisites
-`sudo apt-get update`
-`sudo apt-get upgrade`
-`sudo apt-get install -y build-essential git python-pip libfreetype6-dev libxft-dev libncurses-dev libopenblas-dev gfortran python-matplotlib libblas-dev liblapack-dev libatlas-base-dev python-dev python-pydot linux-headers-generic linux-image-extra-virtual unzip python-numpy swig python-pandas python-sklearn unzip wget pkg-config zip g++ zlib1g-dev libcurl3-dev`
-`sudo pip install -U pip`
+## Install Prerequisites
+    sudo apt-get update
+    sudo apt-get upgrade
+    sudo apt-get install -y build-essential git python-pip libfreetype6-dev libxft-dev libncurses-dev libopenblas-dev gfortran python-matplotlib libblas-dev liblapack-dev libatlas-base-dev python-dev python-pydot linux-headers-generic linux-image-extra-virtual unzip python-numpy swig python-pandas python-sklearn unzip wget pkg-config zip g++ zlib1g-dev libcurl3-dev
+sudo pip install -U pip
 
 
 ## Installing CUDA 8
 Second we wish to use the latest version of the CUDA library with the instance type. The latest version at the date of writing this post is 8.0. To install CUDA download the package from NVIDIA and install it.
-'wget https://developer.nvidia.com/compute/cuda/8.0/prod/local_installers/cuda-repo-ubuntu1604-8-0-local_8.0.44-1_amd64-deb`
-`sudo dpkg -i cuda-repo-ubuntu1604-8-0-local_8.0.44-1_amd64-deb`
-`rm cuda-repo-ubuntu1604-8-0-local_8.0.44-1_amd64-deb`
-`sudo apt-get update`
-`sudo apt-get install -y cuda'
+
+    wget https://developer.nvidia.com/compute/cuda/8.0/prod/local_installers/cuda-repo-ubuntu1604-8-0-local_8.0.44-1_amd64-deb
+    sudo dpkg -i cuda-repo-ubuntu1604-8-0-local_8.0.44-1_amd64-deb
+    rm cuda-repo-ubuntu1604-8-0-local_8.0.44-1_amd64-deb
+    sudo apt-get update
+    sudo apt-get install -y cuda
 
 ## Installing cuDNN
 
@@ -108,51 +109,51 @@ Find_Right_CUDnn
 
 Third we want to download and install latest version of cuDNN. Downloading cuDNN requires logging into NVIDIA developer site, so we can’t use wget to fetch the files. Download the following files from NVIDIA and upload them to your AWS instance.
 
-`cuDNN v5.1 Runtime Library for Ubuntu14.04 (Deb)`
-`cuDNN v5.1 Developer Library for Ubuntu14.04 (Deb)`
+cuDNN v5.1 Runtime Library for Ubuntu14.04 (Deb)
+cuDNN v5.1 Developer Library for Ubuntu14.04 (Deb)
 
 After having uploaded the files to your server, install them using the following commands.
 
-`sudo dpkg -i libcudnn5_5.1.5-1+cuda8.0_amd64.deb`
-`sudo dpkg -i libcudnn5-dev_5.1.5-1+cuda8.0_amd64.deb`
+sudo dpkg -i libcudnn5_5.1.5-1+cuda8.0_amd64.deb
+sudo dpkg -i libcudnn5-dev_5.1.5-1+cuda8.0_amd64.deb
 
 Configure the Environment
 Finally we need to configure the environment to work with CUDA and cuDNN. Add to the following lines to your ~/.profile file.
 
-`export CUDA_HOME=/usr/local/cuda`
-`export CUDA_ROOT=/usr/local/cuda`
-`export PATH=$PATH:$CUDA_ROOT/bin`
-`export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$CUDA_ROOT/lib64`
+export CUDA_HOME=/usr/local/cuda
+export CUDA_ROOT=/usr/local/cuda
+export PATH=$PATH:$CUDA_ROOT/bin
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$CUDA_ROOT/lib64
 
 
 ## Installing TensorFlow
 https://www.tensorflow.org/install/install_linux
 
 Install pip and virtualenv by issuing one of the following commands:
-`$ sudo apt-get install python-pip python-dev python-virtualenv # for Python 2.7`
-`$ sudo apt-get install python3-pip python3-dev python-virtualenv # for Python 3.n`
+$ sudo apt-get install python-pip python-dev python-virtualenv # for Python 2.7
+$ sudo apt-get install python3-pip python3-dev python-virtualenv # for Python 3.n
 
 
 
 Create a virtualenv environment by issuing one of the following commands:
-`$ virtualenv --system-site-packages targetDirectory # for Python 2.7`
-`$ virtualenv --system-site-packages -p python3 targetDirectory # for Python 3.n`
+$ virtualenv --system-site-packages targetDirectory # for Python 2.7
+$ virtualenv --system-site-packages -p python3 targetDirectory # for Python 3.n
 
 where targetDirectory specifies the top of the virtualenv tree. Our instructions assume that targetDirectory is 
 ~/tensorflow, but you may choose any directory.
 
 Activate the virtualenv environment by issuing one of the following commands:
 
-` $ source ~/tensorflow/bin/activate # bash, sh, ksh, or zsh`
-` $ source ~/tensorflow/bin/activate.csh  # csh or tcsh`
+$ source ~/tensorflow/bin/activate # bash, sh, ksh, or zsh
+$ source ~/tensorflow/bin/activate.csh  # csh or tcsh
 
 The preceding source command should change your prompt to the following:
  (tensorflow)$ 
 Issue one of the following commands to install TensorFlow in the active virtualenv environment:
-` (tensorflow)$ pip install --upgrade tensorflow      # for Python 2.7`
-` (tensorflow)$ pip3 install --upgrade tensorflow     # for Python 3.n`
-` (tensorflow)$ pip install --upgrade tensorflow-gpu  # for Python 2.7 and GPU`
-` (tensorflow)$ pip3 install --upgrade tensorflow-gpu # for Python 3.n and GPU`
+(tensorflow)$ pip install --upgrade tensorflow      # for Python 2.7
+(tensorflow)$ pip3 install --upgrade tensorflow     # for Python 3.n
+(tensorflow)$ pip install --upgrade tensorflow-gpu  # for Python 2.7 and GPU
+(tensorflow)$ pip3 install --upgrade tensorflow-gpu # for Python 3.n and GPU
 
 
 
@@ -160,11 +161,11 @@ Issue one of the following commands to install TensorFlow in the active virtuale
 
 
 #Validate The Installation
-`# Python
+# Python
 import tensorflow as tf
 hello = tf.constant('Hello, TensorFlow!')
 sess = tf.Session()
-print(sess.run(hello))`
+print(sess.run(hello))
 
 
 
