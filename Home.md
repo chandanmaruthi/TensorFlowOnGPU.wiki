@@ -80,6 +80,9 @@ http://expressionflow.com/2016/10/09/installing-tensorflow-on-an-aws-ec2-p2-gpu-
 
 
 ## Installing CUDA 8
+CUDA is a parallel computing platform and application programming interface (API) model created by Nvidia.[1] It allows software developers and software engineers to use a CUDA-enabled graphics processing unit (GPU) for general purpose processing – an approach termed GPGPU (General-Purpose computing on Graphics Processing Units). The CUDA platform is a software layer that gives direct access to the GPU's virtual instruction set and parallel computational elements, for the execution of compute kernels.[2]
+https://en.wikipedia.org/wiki/CUDA
+
 Second we wish to use the latest version of the CUDA library with the instance type. The latest version at the date of writing this post is 8.0. To install CUDA download the package from NVIDIA and install it.
 
     wget https://developer.nvidia.com/compute/cuda/8.0/prod/local_installers/cuda-repo-ubuntu1604-8-0-local_8.0.44-1_amd64-deb
@@ -89,6 +92,8 @@ Second we wish to use the latest version of the CUDA library with the instance t
     sudo apt-get install -y cuda
 
 ## Installing cuDNN
+The NVIDIA CUDA® Deep Neural Network library (cuDNN) is a GPU-accelerated library of primitives for deep neural networks. cuDNN provides highly tuned implementations for standard routines such as forward and backward convolution, pooling, normalization, and activation layers. cuDNN is part of the NVIDIA Deep Learning SDK.
+https://developer.nvidia.com/cudnn
 
 ### Visit Nvidia Developer Portal
 ![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/screenShotsTfGpu/Nvidia_Developer_Portal.png)
