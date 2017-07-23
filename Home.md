@@ -76,7 +76,7 @@ http://expressionflow.com/2016/10/09/installing-tensorflow-on-an-aws-ec2-p2-gpu-
     sudo apt-get update
     sudo apt-get upgrade
     sudo apt-get install -y build-essential git python-pip libfreetype6-dev libxft-dev libncurses-dev libopenblas-dev gfortran python-matplotlib libblas-dev liblapack-dev libatlas-base-dev python-dev python-pydot linux-headers-generic linux-image-extra-virtual unzip python-numpy swig python-pandas python-sklearn unzip wget pkg-config zip g++ zlib1g-dev libcurl3-dev
-sudo pip install -U pip
+    sudo pip install -U pip
 
 
 ## Installing CUDA 8
