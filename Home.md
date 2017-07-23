@@ -177,7 +177,10 @@ The preceding source command should change your prompt to the following:
     sess = tf.Session()
     print(sess.run(hello))
 
-
+## Matrix Additions with GPUs
+![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/MatrixAddition.png)
+## Matrix Multiplication with GPUs
+![](https://github.com/chandanmaruthi/TensorFlowOnGPU/blob/master/MatrixMultiplication.png)
 
 
 
