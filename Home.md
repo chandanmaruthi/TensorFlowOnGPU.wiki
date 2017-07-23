@@ -1,4 +1,9 @@
 # GPU Computing on the cloud for 1 dollar
+
+    Author: Chandan Maruthi
+    Email: chandan.maruthi@gmail.com
+    Linkedin: https://www.linkedin.com/in/chandanmaruthi/
+
 Computing complex models for AI and ML projects requires extensive resources and training takes forever.
 GPUs allow for faster computations and makes training practical. In this talk we will look at how to use GPUs on the cloud specifically with Tensorflow on Amazon EC2 .
 
